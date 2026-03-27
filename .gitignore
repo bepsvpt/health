@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+
+# Allow specific files
+!.gitignore
+!generate_report.py
+!chart.min.js
+!preview.webp
+!README.md
+!LICENSE.md
